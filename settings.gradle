@@ -1,0 +1,27 @@
+pluginManagement {
+	repositories {
+		maven {
+			name = 'Fabric'
+			url = 'https://maven.fabricmc.net/'
+		}
+		mavenCentral()
+		gradlePluginPortal()
+	}
+}
+
+plugins {
+	id("dev.kikugie.stonecutter").version "0.10"
+}
+
+stonecutter {
+	kotlinController = false
+	centralScript = "build.gradle"
+
+	create(getRootProject()) {
+		versions '26.3'
+		vcsVersion = '26.3'
+	}
+}
+
+// Should match your modid
+rootProject.name = 'template-mod'
