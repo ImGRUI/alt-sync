@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "me.imgrui.altsync.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ConnectScreenMixin",
+    "FakeChunkManagerMixin",
+    "MapProcessorMixin",
+    "MinimapWorldStateUpdaterMixin",
+    "StringUtilsMixin",
+    "VoxyClientInstanceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

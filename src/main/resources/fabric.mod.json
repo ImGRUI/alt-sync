@@ -1,30 +1,35 @@
 {
 	"schemaVersion": 1,
-	"id": "template-mod",
+	"id": "alt-sync",
 	"version": "${mod_version}",
-	"name": "Template Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Alt Sync",
+	"description": "Syncs mods data between different addresses.",
 	"authors": [
-		"Me!"
+		"ImGRUI"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://modrinth.com/mod/alt-sync",
+		"sources": "https://github.com/ImGRUI/alt-sync",
+		"issues": "https://github.com/ImGRUI/alt-sync/issues"
 	},
-	"license": "CC0-1.0",
-	"icon": "assets/template-mod/icon.png",
-	"environment": "*",
+	"license": "GPL-3.0",
+	"icon": "assets/alt-sync/icon.png",
+	"environment": "client",
 	"entrypoints": {
 		"main": [
-			"me.imgrui.templatemod.TemplateMod"
+			"me.imgrui.altsync.AltSync"
+		],
+		"modmenu": [
+			"me.imgrui.altsync.config.ModMenuIntegration"
 		]
 	},
 	"mixins": [
-		"template-mod.mixins.json"
+		"alt-sync.mixins.json"
 	],
 	"depends": {
 		"fabricloader": "*",
 		"minecraft": "${mod_target}",
-		"fabric-api": "*"
+		"fabric-api": "*",
+		"yet_another_config_lib_v3": "*"
 	}
 }

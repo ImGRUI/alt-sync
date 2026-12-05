@@ -30,6 +30,24 @@ dependencies {
 	implementation "net.fabricmc:fabric-loader:${property("deps.loader")}"
 
 	implementation "net.fabricmc.fabric-api:fabric-api:${property("deps.fabric_api")}"
+
+	implementation "maven.modrinth:modmenu:${property('deps.mod_menu')}"
+
+	implementation "maven.modrinth:yacl:${property('deps.yacl')}"
+
+	implementation "maven.modrinth:voxy:${property('deps.voxy')}"
+
+	implementation "maven.modrinth:sodium:${property('deps.sodium')}"
+
+	implementation "maven.modrinth:litematica:${property('deps.litematica')}"
+
+	implementation "maven.modrinth:malilib:${property('deps.malilib')}"
+
+	implementation "maven.modrinth:xaeros-world-map:${property('deps.xaero_world_map')}"
+
+	implementation "maven.modrinth:xaeros-minimap:${property('deps.xaero_minimap')}"
+
+	implementation "maven.modrinth:bobby:${property('deps.bobby')}"
 }
 
 processResources {
