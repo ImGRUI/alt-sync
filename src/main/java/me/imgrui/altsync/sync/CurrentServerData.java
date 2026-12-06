@@ -10,7 +10,6 @@ public class CurrentServerData {
 
     public static void newData(String newServerAddress) {
         rawServerAddress = newServerAddress;
-        if (!AltSyncConfig.isEnabled()) return;
         if (shouldComputeAddress()) computeAddress();
         SanitizedServerAddress = rawServerAddress.replace(":","_");
     }
@@ -34,7 +33,7 @@ public class CurrentServerData {
     }
 
     private static boolean shouldComputeAddress() {
-        return (AltSync.voxyLoaded && AltSyncConfig.config().voxySync) || (AltSync.malilibLoaded && AltSyncConfig.config().masaModsSync) || (AltSync.xaeroWorldMapLoaded && AltSyncConfig.config().xaeroWorldMapSync) || (AltSync.xaeroMinimapLoaded && AltSyncConfig.config().xaeroMinimapSync) || (AltSync.bobbyLoaded && AltSyncConfig.config().bobbySync) || (AltSync.voxelMapLoaded && AltSyncConfig.config().voxelMapSync);
+        return (AltSync.voxyLoaded && AltSyncConfig.config().voxySync) || (AltSync.bobbyLoaded && AltSyncConfig.config().bobbySync) || (AltSync.xaeroWorldMapLoaded && AltSyncConfig.config().xaeroWorldMapSync) || (AltSync.xaeroMinimapLoaded && AltSyncConfig.config().xaeroMinimapSync) || (AltSync.voxelMapLoaded && AltSyncConfig.config().voxelMapSync) || (AltSync.malilibLoaded && AltSyncConfig.config().masaModsSync);
     }
 
     public static String getRedirectedSanitizedAddress() {

@@ -1,5 +1,6 @@
 package me.imgrui.altsync.mixin;
 
+import me.imgrui.altsync.config.AltSyncConfig;
 import me.imgrui.altsync.sync.CurrentServerData;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.ConnectScreen;
@@ -16,6 +17,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public class ConnectScreenMixin {
     @Inject(method = "startConnecting", at = @At("HEAD"))
     private static void altSync$grabAddress(Screen parent, Minecraft minecraft, ServerAddress hostAndPort, ServerData data, boolean isQuickPlay, TransferState transferState, CallbackInfo ci) {
-        CurrentServerData.newData(data.ip);
+        if (AltSyncConfig.config().modEnabled) CurrentServerData.newData(data.ip);
     }
 }

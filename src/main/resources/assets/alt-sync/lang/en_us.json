@@ -5,7 +5,7 @@
   "alt-sync.modEnabled.description": "Toggles all mod functionality",
 
   "alt-sync.voxySync": "Sync Voxy",
-  "alt-sync.voxySync.description": "If you're using Voxy Extra, don't forget to disable LoD Mirror and LoD Merge!",
+  "alt-sync.voxySync.description": "If you're using Voxy Extra, don't forget to disable LoD Mirror and LoD Merge! They may conflict with this setting.",
 
   "alt-sync.masaModsSync": "Sync masa's mods",
   "alt-sync.masaModsSync.description": "Masa's mods (Item Scroller, Litematica, MiniHUD) get server data from Malilib, so you can't disable them one by one.",
@@ -19,5 +19,5 @@
   "alt-sync.voxelMapSync": "Sync VoxelMap",
 
   "alt-sync.syncList": "Sync list",
-  "alt-sync.syncList.description": "Each field represents a single storage.\n\nFormat for every field:\n\nBaseIP AltIP AltIP\n\nBaseIP - storage folder. AltIP - addresses that are redirected to BaseIP folder. If only BaseIP is present, mod will check it for similarity with the current address.\n\nExamples:\n\nyour.beautiful.server alt.your.beautiful.server\n\nplay.beautiful.server alt.beautiful.server more.beautiful.server\n\npepeland.net (any address containing pepeland.net would be redirected)"
+  "alt-sync.syncList.description": "Each field represents a single storage.\n\nFormat for every field:\n\nBaseIP AltIP AltIP\n\nBaseIP - storage folder. AltIP - addresses that are redirected to BaseIP folder. If only BaseIP is present, mod will check it for similarity with the current address.\n\nExamples (IPs are separated by spaces):\n\nyour.beautiful.server alt.your.beautiful.server\n\nplay.beautiful.server alt.beautiful.server more.beautiful.server\n\npepeland.net (any address containing pepeland.net would be redirected to pepeland.net)"
 }

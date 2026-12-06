@@ -116,8 +116,4 @@ public class AltSyncConfig {
     public static AltSyncConfig config() {
         return CONFIG.instance();
     }
-
-    public static boolean isEnabled() {
-        return AltSyncConfig.config().modEnabled && !AltSyncConfig.config().syncList.isEmpty();
-    }
 }
