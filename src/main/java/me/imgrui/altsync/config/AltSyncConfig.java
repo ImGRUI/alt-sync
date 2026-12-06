@@ -40,6 +40,9 @@ public class AltSyncConfig {
     public boolean bobbySync = true;
 
     @SerialEntry
+    public boolean voxelMapSync = true;
+
+    @SerialEntry
     public List<String> syncList = new ArrayList<>();
 
     public static Screen createScreen(Screen parent) {
@@ -62,11 +65,10 @@ public class AltSyncConfig {
                                 .build()
                         )
                         .option(Option.<Boolean>createBuilder()
-                                .name(Component.translatable("alt-sync.masaModsSync"))
-                                .description(OptionDescription.of(Component.translatable("alt-sync.masaModsSync.description")))
-                                .binding(defaults.masaModsSync, () -> config.masaModsSync, (value) -> config.masaModsSync = value)
+                                .name(Component.translatable("alt-sync.bobbySync"))
+                                .binding(defaults.bobbySync, () -> config.bobbySync, (value) -> config.bobbySync = value)
                                 .controller(TickBoxControllerBuilder::create)
-                                .available(AltSync.malilibLoaded)
+                                .available(AltSync.bobbyLoaded)
                                 .build()
                         )
                         .option(Option.<Boolean>createBuilder()
@@ -84,10 +86,18 @@ public class AltSyncConfig {
                                 .build()
                         )
                         .option(Option.<Boolean>createBuilder()
-                                .name(Component.translatable("alt-sync.bobbySync"))
-                                .binding(defaults.bobbySync, () -> config.bobbySync, (value) -> config.bobbySync = value)
+                                .name(Component.translatable("alt-sync.voxelMapSync"))
+                                .binding(defaults.voxelMapSync, () -> config.voxelMapSync, (value) -> config.voxelMapSync = value)
                                 .controller(TickBoxControllerBuilder::create)
-                                .available(AltSync.bobbyLoaded)
+                                .available(AltSync.voxelMapLoaded)
+                                .build()
+                        )
+                        .option(Option.<Boolean>createBuilder()
+                                .name(Component.translatable("alt-sync.masaModsSync"))
+                                .description(OptionDescription.of(Component.translatable("alt-sync.masaModsSync.description")))
+                                .binding(defaults.masaModsSync, () -> config.masaModsSync, (value) -> config.masaModsSync = value)
+                                .controller(TickBoxControllerBuilder::create)
+                                .available(AltSync.malilibLoaded)
                                 .build()
                         )
                         .group(ListOption.<String>createBuilder()

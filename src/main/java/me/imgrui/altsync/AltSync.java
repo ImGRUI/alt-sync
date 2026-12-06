@@ -20,6 +20,7 @@ public class AltSync implements ModInitializer {
 	public static final boolean xaeroWorldMapLoaded = fabricLoader.isModLoaded("xaeroworldmap");
 	public static final boolean xaeroMinimapLoaded = fabricLoader.isModLoaded("xaerominimap");
 	public static final boolean bobbyLoaded = fabricLoader.isModLoaded("bobby");
+	public static final boolean voxelMapLoaded = fabricLoader.isModLoaded("voxelmap");
 
 	@Override
 	public void onInitialize() {

@@ -7,7 +7,7 @@
   "alt-sync.voxySync": "Sync Voxy",
 
   "alt-sync.masaModsSync": "Sync masa's mods",
-  "alt-sync.masaModsSync.description": "Masa's mods get server data from Malilib, so you can't disable them one by one.",
+  "alt-sync.masaModsSync.description": "Masa's mods (Item Scroller, Litematica, MiniHUD) get server data from Malilib, so you can't disable them one by one.",
 
   "alt-sync.xaeroWorldMapSync": "Sync Xaero's World Map",
 
@@ -15,6 +15,8 @@
 
   "alt-sync.bobbySync": "Sync Bobby",
 
+  "alt-sync.voxelMapSync": "Sync VoxelMap",
+
   "alt-sync.syncList": "Sync list",
-  "alt-sync.syncList.description": "Each field represents a single storage.\n\nFormat for every field:\n\nBaseIP AltIP AltIP\n\nBaseIP - storage folder. AltIP - addresses that are redirected to BaseIP folder.\n\nExamples:\n\nyour.beautiful.server alt.your.beautiful.server\n\nplay.beautiful.server alt.beautiful.server more.beautiful.server"
+  "alt-sync.syncList.description": "Each field represents a single storage.\n\nFormat for every field:\n\nBaseIP AltIP AltIP\n\nBaseIP - storage folder. AltIP - addresses that are redirected to BaseIP folder. If only BaseIP is present, mod will check it for similarity with the current address.\n\nExamples:\n\nyour.beautiful.server alt.your.beautiful.server\n\nplay.beautiful.server alt.beautiful.server more.beautiful.server\n\npepeland.net (any address containing pepeland.net would be redirected)"
 }

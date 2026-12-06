@@ -20,15 +20,21 @@ public class CurrentServerData {
             String[] list = AltSyncConfig.config().syncList.get(i).trim().split("\\s+");
             String baseAddress = list[0];
             if (baseAddress.equals(rawServerAddress)) return;
+            if (list.length == 1) {
+                if (rawServerAddress.contains(baseAddress)) {
+                    rawServerAddress = baseAddress;
+                    return;
+                }
+            }
             if (ArrayUtils.contains(list, rawServerAddress)) {
                 rawServerAddress = baseAddress;
-                break;
+                return;
             }
         }
     }
 
     private static boolean shouldComputeAddress() {
-        return (AltSync.voxyLoaded && AltSyncConfig.config().voxySync) || (AltSync.malilibLoaded && AltSyncConfig.config().masaModsSync) || (AltSync.xaeroWorldMapLoaded && AltSyncConfig.config().xaeroWorldMapSync) || (AltSync.xaeroMinimapLoaded && AltSyncConfig.config().xaeroMinimapSync) || (AltSync.bobbyLoaded && AltSyncConfig.config().bobbySync);
+        return (AltSync.voxyLoaded && AltSyncConfig.config().voxySync) || (AltSync.malilibLoaded && AltSyncConfig.config().masaModsSync) || (AltSync.xaeroWorldMapLoaded && AltSyncConfig.config().xaeroWorldMapSync) || (AltSync.xaeroMinimapLoaded && AltSyncConfig.config().xaeroMinimapSync) || (AltSync.bobbyLoaded && AltSyncConfig.config().bobbySync) || (AltSync.voxelMapLoaded && AltSyncConfig.config().voxelMapSync);
     }
 
     public static String getRedirectedSanitizedAddress() {

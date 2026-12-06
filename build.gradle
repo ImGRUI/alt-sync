@@ -48,6 +48,8 @@ dependencies {
 	implementation "maven.modrinth:xaeros-minimap:${property('deps.xaero_minimap')}"
 
 	implementation "maven.modrinth:bobby:${property('deps.bobby')}"
+
+	implementation "maven.modrinth:voxelmap-updated:${property('deps.voxelmap')}"
 }
 
 processResources {

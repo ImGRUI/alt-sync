@@ -8,7 +8,8 @@
     "MapProcessorMixin",
     "MinimapWorldStateUpdaterMixin",
     "StringUtilsMixin",
-    "VoxyClientInstanceMixin"
+    "VoxyClientInstanceMixin",
+    "WaypointManagerMixin"
   ],
   "injectors": {
     "defaultRequire": 1
