@@ -88,6 +88,7 @@ public class AltSyncConfig {
                         )
                         .option(Option.<Boolean>createBuilder()
                                 .name(Component.translatable("alt-sync.voxelMapSync"))
+                                .description(OptionDescription.of(Component.translatable("alt-sync.voxelMapSync.description")))
                                 .binding(defaults.voxelMapSync, () -> config.voxelMapSync, (value) -> config.voxelMapSync = value)
                                 .controller(TickBoxControllerBuilder::create)
                                 .available(AltSync.voxelMapLoaded)

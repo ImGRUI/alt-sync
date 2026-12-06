@@ -19,7 +19,7 @@ When you connect to the server, Alt Sync computes redirected server address base
 
 ## Config
 
-![Config screen](https://cdn.modrinth.com/data/cached_images/ce31ce604d09d95575a2710dfc798f1c505e5549_0.webp)
+![Config Screen](https://cdn.modrinth.com/data/cached_images/322f8a233dc089ef687676f1fbac3fe4c66119be_0.webp)
 
 ## Suggestions
 
