@@ -59,6 +59,7 @@ public class AltSyncConfig {
                         )
                         .option(Option.<Boolean>createBuilder()
                                 .name(Component.translatable("alt-sync.voxySync"))
+                                .description(OptionDescription.of(Component.translatable("alt-sync.voxySync.description")))
                                 .binding(defaults.voxySync, () -> config.voxySync, (value) -> config.voxySync = value)
                                 .controller(TickBoxControllerBuilder::create)
                                 .available(AltSync.voxyLoaded)

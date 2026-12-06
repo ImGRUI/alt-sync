@@ -5,6 +5,7 @@
   "alt-sync.modEnabled.description": "Toggles all mod functionality",
 
   "alt-sync.voxySync": "Sync Voxy",
+  "alt-sync.voxySync.description": "If you're using Voxy Extra, don't forget to disable LoD Mirror and LoD Merge!",
 
   "alt-sync.masaModsSync": "Sync masa's mods",
   "alt-sync.masaModsSync.description": "Masa's mods (Item Scroller, Litematica, MiniHUD) get server data from Malilib, so you can't disable them one by one.",
