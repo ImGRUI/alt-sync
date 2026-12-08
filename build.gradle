@@ -39,8 +39,6 @@ dependencies {
 
 	implementation "maven.modrinth:sodium:${property('deps.sodium')}"
 
-	implementation "maven.modrinth:litematica:${property('deps.litematica')}"
-
 	implementation "maven.modrinth:malilib:${property('deps.malilib')}"
 
 	implementation "maven.modrinth:xaeros-world-map:${property('deps.xaero_world_map')}"
